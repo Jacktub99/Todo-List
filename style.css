@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box; /* per assicurare che il padding e il bordo siano inclusi nella larghezza e altezza degli elementi */
+    margin: 0; /* rimozione del margine predefinito */
+    padding: 0; /* rimozione del padding e margine predefinito */
+    font-family:'Courier New', Courier, monospace  /* font predefinito per il testo */
+}
+
+.container {
+    display: flex; /* disposizione flessibile per il contenitore principale */
+    justify-content: center; /* centratura orizzontale */
+    align-items: center; /* centratura verticale e orizzontale */
+    height: 100vh; /* altezza della viewport */
+}
+
+.card-container {
+    width: 400px; /* larghezza del contenitore */
+    padding: 20px; /* padding per il contenitore */
+    border-radius: 10px; /* arrotondamento degli angoli */
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2); /* ombreggiatura per il contenitore */
+    height: 80%;/* altezza del contenitore */
+    width: 90%; /* larghezza del contenitore */
+    background-color: #ffe87f; /* colore di sfondo giallo chiaro */
+}
+
+.input-container {
+    display: flex; /* disposizione flessibile per la sezione input */
+    flex-direction: column; /* disposizione verticale per gli input */
+    align-items: center; /* centratura orizzontale */
+    justify-content: center; /* centratura verticale */
+    height: 200px; /* altezza fissa per la sezione input */
+}
+
+ul {
+    display: flex; /* disposizione flessibile per la lista */
+    align-items: center; /* centratura verticale */
+    justify-content: center; /* centratura orizzontale */
+    flex-direction: column; /* disposizione verticale */
+    list-style: none; /* rimosso il punto elenco predefinito */
+    padding: 0; /* rimosso il padding predefinito */
+}
+
+.input-container input {
+    border: 0; /* rimosso il bordo predefinito */
+    outline: 0; /* rimosso il bordo predefinito */
+    border-bottom: 1px solid black; /* bordo inferiore per il campo di input */
+    margin-top: 20px; /* margine per distanziare dal titolo */
+    margin-bottom: 10px; /* margine per distanziare dal pulsante */
+    width: 90%; /* larghezza del campo di input */
+    padding: 10px; /* aggiunto per un padding interno */
+    border-radius: 5px; /* aggiunto per arrotondare gli angoli */
+    font-size: 22px; /* dimensione del testo */
+}
+
+.input-container button {
+    width: 50%; /* larghezza del pulsante */
+    height: 50px;/* aggiunto per un'altezza fissa */
+    padding: 10px;/* aggiunto per un padding interno */
+    font-size: 22px; /* dimensione del testo */
+    color: white; /* colore del testo */
+    background-color: rgb(0, 132, 0);/* verde scuro */
+    box-shadow: inset 0 0 0 2px #7ce079; /* aggiunto per un effetto di bordo interno */
+    transition: all 0.3s ease; /* aggiunto per una transizione più fluida */
+    border: none ; /* rimosso il bordo predefinito */
+    border-radius: 5px; /* aggiunto per arrotondare gli angoli */
+    cursor: pointer; /* aggiunto per cambiare il cursore al passaggio del mouse */
+    
+}
+
+.task-container {
+    display: flex;
+    flex-direction: column; /* cambiare la disposizione in colonna */
+    align-items: center; /* centrare gli elementi orizzontalmente */
+    justify-content: center; /* centrare gli elementi verticalmente */
+    width: 100%; /* assicurarsi che la larghezza sia al 100% */
+    margin-top: 50px; /* aggiungere un margine superiore per distanziare dalla sezione input */
+}
+
+#task-list {
+    width: 90%; /* assicurarsi che la larghezza sia al 90% */
+    padding: 10px; /* aggiungere un padding per distanziare gli elementi */
+}
+
+#task-list li {
+    display: flex; /* disposizione flessibile per gli elementi della lista */
+    justify-content: space-between; /* spazio tra gli elementi */
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2); /* ombreggiatura per il contenitore */
+    margin-top: 20px; /* margine superiore per distanziare gli elementi */
+    align-items: center; /* centratura verticale */
+    width: 90%; /* larghezza del 80% per gli elementi della lista */
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+}
+
+.delete-todo h3 {
+  margin: 0;
+  color: red;
+  cursor: pointer;
+}
+
+/* Animazione per rimozione task */
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.3s ease-out;
+}
+
+/* Messaggio di conferma */
+.task-message {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #28a745;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  opacity: 1;
+  transition: opacity 0.5s ease;
+  z-index: 1000;
+}
